@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu | Aishwarya Ruchulu - Multi-Cuisine Restaurant</title>
+    <meta name="description"
+        content="Explore the delicious menu at Aishwarya Ruchulu. Enjoy our Wood-Fired Pizzas, Chinese, Burgers, Sandwiches, Fries and Desserts in Parsigutta." />
+    <meta property="og:title" content="Menu - Aishwarya Ruchulu" />
+    <meta property="og:description" content="From Wood-Fired Pizzas to Chinese Delights. Check out our full menu." />
+    <meta property="og:type" content="website" />
+    <link rel="canonical" href="https://aishwaryaruchulu.com/menu.html" />
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+    <!-- ════ NAVBAR ════ -->
+    <nav id="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-main">Aishwarya Ruchulu</span>
+                <span class="logo-sub">Multi-Cuisine Restaurant</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="https://wa.me/917997420136?text=Hi!%20I%20want%20to%20order%20food." target="_blank"
+                        class="nav-cta">📱 Order Now</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" id="mobileNav">
+        <button class="close-btn" id="mobileNavClose">✕</button>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://wa.me/917997420136?text=Hi!%20I%20want%20to%20order%20food." target="_blank"
+            style="color:var(--orange)">📱 Order Now</a>
+    </div>
+
+    <!-- ════ PAGE BANNER ════ -->
+    <div class="page-banner">
+        <div class="page-banner-bg"
+            style="background-image: url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1600&q=80');">
+        </div>
+        <div class="container page-banner-content text-center reveal">
+            <div class="breadcrumb justify-content-center" style="justify-content: center;">
+                <a href="index.html">Home</a> <span>/</span> <span>Menu</span>
+            </div>
+            <h1 class="hero-title serif">Our <span class="gradient-text">Menu</span></h1>
+            <p class="hero-sub text-center mx-auto">Explore our wide variety of multi-cuisine delights crafted with love
+                and fresh ingredients.</p>
+        </div>
+    </div>
+
+    <!-- ════ MENU EXCLUSIVE ════ -->
+    <section id="menu-page" style="background:var(--bg-dark);">
+        <div class="container">
+
+            <!-- Menu Tabs -->
+            <div class="menu-tabs reveal">
+                <button class="menu-tab active" data-tab="pizza">Wood-Fired Pizzas</button>
+                <button class="menu-tab" data-tab="chinese">Chinese</button>
+                <button class="menu-tab" data-tab="burgers">Burgers</button>
+                <button class="menu-tab" data-tab="sandwiches">Sandwiches</button>
+                <button class="menu-tab" data-tab="fries">Fries</button>
+                <button class="menu-tab" data-tab="desserts">Desserts</button>
+            </div>
+
+            <!-- Pizzas -->
+            <div class="menu-section active" id="menu-pizza">
+                <div class="menu-grid">
+                    <!-- Item 1 -->
+                    <div class="menu-card reveal">
+                        <div class="menu-card-img">
+                            <div class="veg-badge veg"></div>
+                            <img src="images/pizza.png" alt="Margherita Pizza" loading="lazy">
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Classic Margherita Pizza</h3>
+                            <p>Fresh tomato sauce, authentic mozzarella, and basil leaves on a wood-fired crust.</p>
+                            <div class="menu-card-footer">
+                                <span class="menu-price">₹199</span>
+                                <a href="https://wa.me/917997420136?text=I'd%20like%20to%20order%20Classic%20Margherita%20Pizza"
+                                    target="_blank" class="menu-order-btn">Add +</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="menu-card reveal delay-1">
+                        <div class="menu-card-img">
+                            <div class="veg-badge veg"></div>
+                            <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?w=500&q=80"
+                                alt="Farmhouse Pizza" loading="lazy">
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Veg Farmhouse Pizza</h3>
+                            <p>Loaded with mushrooms, bell peppers, onions, tomatoes, and golden corn.</p>
+                            <div class="menu-card-footer">
+                                <span class="menu-price">₹249</span>
+                                <a href="https://wa.me/917997420136?text=I'd%20like%20to%20order%20Veg%20Farmhouse%20Pizza"
+                                    target="_blank" class="menu-order-btn">Add +</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="menu-card reveal delay-2">
+                        <div class="menu-card-img">
+                            <div class="veg-badge veg"></div>
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500&q=80"
+                                alt="Paneer Tikka Pizza" loading="lazy">
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Paneer Tikka Pizza</h3>
+                            <p>Spicy paneer chunks, red paprika, onions, and capsicum with tandoori sauce.</p>
+                            <div class="menu-card-footer">
+                                <span class="menu-price">₹279</span>
+                                <a href="https://wa.me/917997420136?text=I'd%20like%20to%20order%20Paneer%20Tikka%20Pizza"
+                                    target="_blank" class="menu-order-btn">Add +</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="menu-card reveal">
+                        <div class="menu-card-img">
+                            <div class="veg-badge nonveg"></div>
+                            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500&q=80"
+                                alt="Chicken Pepperoni Pizza" loading="lazy">
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Chicken Pepperoni Pizza</h3>
+                            <p>Classic chicken pepperoni slices generously layered over melted cheese.</p>
+                            <div class="menu-card-footer">
+                                <span class="menu-price">₹299</span>
+                                <a href="https://wa.me/917997420136?text=I'd%20like%20to%20order%20Chicken%20Pepperoni%20Pizza"
+                                    target="_blank" class="menu-order-btn">Add +</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chinese -->
+            <div class="menu-section" id="menu-chinese">
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <div class="menu-card-img">
+                            <div class="veg-badge veg"></div>
+                            <img src="https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?w=500&q=80"
+                                alt="Veg Fried Rice">
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Veg Manchurian & Fried Rice</h3>
+                            <p>Crispy vegetable balls tossed in dark soy sauce, served with aromatic fried rice.</p>
+                            <div class="menu-card-footer">
+                                <span class="menu-price">₹179</span>
+                                <a href="https://wa.me/917997420136?text=I'd%20like%20to%20order%20Veg%20Manchurian%20%26%20Fried%20Rice"
+                                    target="_blank" class="menu-order-btn">Add +</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img">
+                            <div class="veg-badge nonveg"></div>
+                            <img src="https://images.unsplash.com/photo-1626804475297-41609ea084eb?w=500&q=80"
+                                alt="Chicken Noodles">
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Spicy Chicken Hakka Noodles</h3>
+                            <p>Wok-tossed noodles with shredded chicken, crunchy vegetables, and chilli garlic sauce.
+                            </p>
+                            <div class="menu-card-footer">
+                                <span class="menu-price">₹199</span>
+                                <a href="https://wa.me/917997420136?text=I'd%20like%20to%20order%20Spicy%20Chicken%20Hakka%20Noodles"
+                                    target="_blank" class="menu-order-btn">Add +</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Burgers -->
+            <div class="menu-section" id="menu-burgers">
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <div class="menu-card-img">
+                            <div class="veg-badge veg"></div>
+                            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&q=80"
+                                alt="Veg Burger">
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Crispy Veggie Burger</h3>
+                            <p>Crunchy vegetable patty with fresh lettuce, tomatoes, and eggless mayo.</p>
+                            <div class="menu-card-footer">
+                                <span class="menu-price">₹99</span>
+                                <a href="https://wa.me/917997420136?text=I'd%20like%20to%20order%20Crispy%20Veggie%20Burger"
+                                    target="_blank" class="menu-order-btn">Add +</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img">
+                            <div class="veg-badge nonveg"></div>
+                            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=500&q=80"
+                                alt="Chicken Burger">
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Double Chicken Cheese Burger</h3>
+                            <p>Double grilled chicken patties, melted cheddar, pickles, and our secret sauce.</p>
+                            <div class="menu-card-footer">
+                                <span class="menu-price">₹189</span>
+                                <a href="https://wa.me/917997420136?text=I'd%20like%20to%20order%20Double%20Chicken%20Cheese%20Burger"
+                                    target="_blank" class="menu-order-btn">Add +</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sandwiches -->
+            <div class="menu-section" id="menu-sandwiches">
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <div class="menu-card-img">
+                            <div class="veg-badge veg"></div>
+                            <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=500&q=80"
+                                alt="Club Sandwich">
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Veg Club Sandwich</h3>
+                            <p>Triple-layered delight with cucumber, tomatoes, cheese, coleslaw, and fries on the side.
+                            </p>
+                            <div class="menu-card-footer">
+                                <span class="menu-price">₹129</span>
+                                <a href="https://wa.me/917997420136?text=I'd%20like%20to%20order%20Veg%20Club%20Sandwich"
+                                    target="_blank" class="menu-order-btn">Add +</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fries -->
+            <div class="menu-section" id="menu-fries">
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <div class="menu-card-img">
+                            <div class="veg-badge veg"></div>
+                            <img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?w=500&q=80"
+                                alt="French Fries">
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Peri Peri Fries</h3>
+                            <p>Crispy golden fries tossed in our signature spicy and tangy peri peri seasoning.</p>
+                            <div class="menu-card-footer">
+                                <span class="menu-price">₹89</span>
+                                <a href="https://wa.me/917997420136?text=I'd%20like%20to%20order%20Peri%20Peri%20Fries"
+                                    target="_blank" class="menu-order-btn">Add +</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desserts -->
+            <div class="menu-section" id="menu-desserts">
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <div class="menu-card-img">
+                            <div class="veg-badge veg"></div>
+                            <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=500&q=80"
+                                alt="Brownie">
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Sizzling Brownie with Ice Cream</h3>
+                            <p>Hot gooey chocolate brownie served on a sizzler plate with vanilla ice cream and fudge
+                                sauce.</p>
+                            <div class="menu-card-footer">
+                                <span class="menu-price">₹159</span>
+                                <a href="https://wa.me/917997420136?text=I'd%20like%20to%20order%20Sizzling%20Brownie"
+                                    target="_blank" class="menu-order-btn">Add +</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ════ FOOTER ════ -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo-main">Aishwarya Ruchulu</div>
+                    <p>Fresh. Tasty. Unforgettable. Your favourite multi-cuisine restaurant in Parsigutta, Secunderabad
+                        — serving happiness on every plate.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-btn" aria-label="Instagram">📸</a>
+                        <a href="#" class="social-btn" aria-label="Facebook">👍</a>
+                        <a href="https://wa.me/917997420136" target="_blank" class="social-btn"
+                            aria-label="WhatsApp">💬</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">🏠 Home</a></li>
+                        <li><a href="menu.html">🍕 Menu</a></li>
+                        <li><a href="about.html">ℹ️ About Us</a></li>
+                        <li><a href="gallery.html">🖼️ Gallery</a></li>
+                        <li><a href="contact.html">📞 Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Our Menu</h4>
+                    <ul>
+                        <li><a href="menu.html#pizza">🍕 Pizzas</a></li>
+                        <li><a href="menu.html#chinese">🥡 Chinese</a></li>
+                        <li><a href="menu.html#burgers">🍔 Burgers</a></li>
+                        <li><a href="menu.html#sandwiches">🥪 Sandwiches</a></li>
+                        <li><a href="menu.html#desserts">🍰 Desserts</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><a href="tel:07997420136">📞 07997420136</a></li>
+                        <li><a href="https://wa.me/917997420136" target="_blank">💬 WhatsApp Us</a></li>
+                        <li><a href="#">📍 Parsigutta, Secunderabad</a></li>
+                        <li><a href="#">🕐 Open 10AM – 10PM</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Aishwarya Ruchulu. All rights reserved.</p>
+                <div class="rating-badge">⭐ 5.0 Google Rating — Parsigutta, Secunderabad</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ════ FLOATING BUTTONS ════ -->
+    <a href="https://wa.me/917997420136?text=Hi!%20I%20want%20to%20order%20food." target="_blank" class="fab-whatsapp"
+        aria-label="Order on WhatsApp">💬</a>
+    <div class="sticky-call">
+        <a href="tel:07997420136">📞 Call Now: 07997420136</a>
+    </div>
+
+    <script src="js/main.js"></script>
+    <!-- Handle hash navigation for menu tabs -->
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            if (window.location.hash) {
+                const hash = window.location.hash.replace('#', '');
+                const tab = document.querySelector(`.menu-tab[data-tab="${hash}"]`);
+                if (tab) tab.click();
+            }
+        });
+    </script>
+</body>
+
+</html>
